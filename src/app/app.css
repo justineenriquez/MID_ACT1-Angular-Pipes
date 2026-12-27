@@ -1,0 +1,75 @@
+::ng-deep body {
+  margin: 0;
+  background: #eef6ef;
+  color: #25332c;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+:host {
+  display: block;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+/* page title */
+:host ::ng-deep h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 24px;
+  padding: 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2f6b52, #6fae8e);
+    color: #ffffff !important;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* cards in a responsive grid */
+:host ::ng-deep app-pipes-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 18px;
+}
+
+:host ::ng-deep .demo {
+  background: linear-gradient(135deg, #ffffff, #f0f8f1);
+  border-top: 5px solid #5e9e7e;
+  border-radius: 14px;
+  padding: 18px 20px;
+  line-height: 1.9;
+  box-shadow: 0 4px 14px rgba(47, 107, 82, 0.12);
+  overflow-wrap: anywhere;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+:host ::ng-deep .demo:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(47, 107, 82, 0.22);
+}
+
+:host ::ng-deep .demo h3 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d4e8da;
+  color: #2f6b52;
+  font-size: 1.05rem;
+}
+
+:host ::ng-deep .demo p {
+  margin: 4px 0;
+}
+
+:host ::ng-deep pre {
+  background: #1f3a2e;
+  color: #d6f5e0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+:host ::ng-deep .author {
+  grid-column: 1 / -1;
+  margin: -12px 0 6px;
+  text-align: center;
+  color: #2f6b52;
+  font-weight: 600;
+}
